@@ -1,0 +1,1 @@
+Little project with VIPER architecture. Allows you to add a gallery pager as in Instagram. If there are more then 5 pages, indicators will become smaller and animate their size changes for each page slide.
